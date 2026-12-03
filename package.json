@@ -1,0 +1,82 @@
+{
+  "name": "oxlint-plugin-slimmesh",
+  "version": "0.1.0",
+  "description": "3D asset linter: an oxlint and ESLint plugin that flags heavy glTF and GLB models on the line of code that uses them, with a CLI to inspect, preview before and after in 3D, and optimize them locally.",
+  "keywords": [
+    "oxlint",
+    "oxlint-plugin",
+    "oxc",
+    "eslint",
+    "eslint-plugin",
+    "lint",
+    "3d",
+    "gltf",
+    "glb",
+    "gltf-transform",
+    "meshoptimizer",
+    "meshopt",
+    "draco",
+    "threejs",
+    "react-three-fiber",
+    "web-performance",
+    "asset-optimization",
+    "slimmesh"
+  ],
+  "homepage": "https://github.com/lndgalante/oxlint-plugin-slimmesh#readme",
+  "bugs": "https://github.com/lndgalante/oxlint-plugin-slimmesh/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lndgalante/oxlint-plugin-slimmesh.git"
+  },
+  "author": "Leonardo Galante",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "bin": {
+    "oxlint-plugin-slimmesh": "bin/slimmesh.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "oxlint --deny-warnings src bin test",
+    "check:package": "node scripts/check-package.js"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "draco3dgltf": "^1.5.9",
+    "meshoptimizer": "^0.23.0",
+    "sharp": "^0.35.6"
+  },
+  "peerDependencies": {
+    "eslint": ">=9.0.0 <11",
+    "oxlint": ">=1.60.0 <2"
+  },
+  "peerDependenciesMeta": {
+    "eslint": {
+      "optional": true
+    },
+    "oxlint": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "eslint": "^10.0.0",
+    "oxlint": "^1.60.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

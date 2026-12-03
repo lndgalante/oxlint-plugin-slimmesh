@@ -1,0 +1,7 @@
+{
+  "categories": { "correctness": "off" },
+  "jsPlugins": ["../src/index.js"],
+  "rules": {
+    "slimmesh/compressible-model": "warn"
+  }
+}
